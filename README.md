@@ -1,4 +1,5 @@
-<!-- playwright project for login search and edit playwright-python-sample/
+playwright project for login search and edit 
+playwright-python-sample/
 │
 ├── tests/
 │   ├── test_login.py
@@ -14,5 +15,5 @@
 │
 ├── requirements.txt
 ├── README.md
-├── pytest.ini -->
+├── pytest.ini
 
